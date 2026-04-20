@@ -1,0 +1,10 @@
+langchain==1.2.15
+langchain-community==0.4.1
+langchain-groq==1.1.2
+langchain-mcp-adapters==0.2.2
+langgraph==1.1.8
+mcp==1.27.0
+pydantic==2.13.2
+python-dotenv==1.2.2
+jupyter==1.1.1
+ddgs==9.14.0
